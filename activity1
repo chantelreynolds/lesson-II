@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="uft-8">
+<meta name="veiwport" content="width=device-width">
+<title>replit</title>
+<link href="style.css" rel="stylesheet" type="type/css" />
+    </head>
+    <body>
+        <!-- Let's try using various headings and paragraphs-- >
+         <b> My name is chantel Reynolds. i am 13 years old. </b><br>
+
+            <strong> My name is chantel Reynolds. i am 13 years old. </strong><br>
+
+            <i> My name is chantel Reynolds. i am 13 years old. </i><br>
+
+            <em> My name is chantel Reynolds. i am 13 years old. </em><br>
+
+            <mark> My name is chantel Reynolds. i am 13 years old. </mark><br>
+
+            <small> My name is chantel Reynolds. i am 13 years old. </small><br>
+
+            <del> My name is chantel Reynolds. i am 13 years old. </del><br>
+
+            My name is <sup>Chantel Reynolds</sup>. i am <sub>13</sub> years old.<br>
+    </body>
+</html>
